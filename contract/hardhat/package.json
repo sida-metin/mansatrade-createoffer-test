@@ -1,5 +1,25 @@
 {
   "name": "hardhat",
   "version": "1.0.0",
-  "type": "module"
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test"
+  },
+  "devDependencies": {
+  "@nomicfoundation/hardhat-ignition": "^3.0.0",
+  "@nomicfoundation/hardhat-ignition-viem": "^3.0.0",
+  "@nomicfoundation/hardhat-keystore": "^3.0.0",
+  "@nomicfoundation/hardhat-network-helpers": "^3.0.0",
+  "@nomicfoundation/hardhat-node-test-runner": "^3.0.0",
+  "@nomicfoundation/hardhat-toolbox-viem": "5.0.0",
+  "@nomicfoundation/hardhat-viem": "^3.0.0",
+  "@nomicfoundation/hardhat-viem-assertions": "^3.0.0",
+  "@nomicfoundation/hardhat-verify": "^3.0.0",
+  "hardhat": "3.3.0",
+  "typescript": "^5.8.0",
+  "viem": "^2.30.0"
+}
+
 }
